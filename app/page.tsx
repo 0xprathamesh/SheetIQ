@@ -1,7 +1,7 @@
 import React from "react";
 
 import Header from "@/components/Header";
-import Hero from "@/components/Hero";
+// import Hero from "@/components/Hero";
 import BankLogos from "@/components/BankLogos";
 import FeaturesSection from "@/components/Features";
 
@@ -11,7 +11,7 @@ const page = () => {
       <Header />
 
       <main className="container mx-auto px-4 py-8 flex flex-col items-center flex-grow">
-        <Hero />
+        {/* <Hero /> */}
       </main>
       <BankLogos />
       <main className="container mx-auto px-4 py-8 flex flex-col items-center flex-grow">
