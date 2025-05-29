@@ -69,8 +69,8 @@ const FeaturesSection = () => {
   ];
 
   return (
-    <section id="features" className="py-20 ">
-      <div className="container max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="features" className="py-16 px-6 md:mt-20">
+      <div className="container max-w-7xl ">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Powerful Analytics Features
