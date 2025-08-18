@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  BarChart2,
   Zap,
   PieChart,
   Users,
@@ -9,9 +8,10 @@ import {
   TrendingUp,
   LucideIcon,
 } from "lucide-react";
-
+import { MdOutlineQueryStats  } from "react-icons/md";
+import { IconType } from "react-icons";
 interface FeatureCardProps {
-  icon: LucideIcon;
+  icon: IconType | LucideIcon;
   title: string;
   description: string;
 }
@@ -31,7 +31,7 @@ const FeatureCard = ({ icon: Icon, title, description }: FeatureCardProps) => {
 const FeaturesSection = () => {
   const features = [
     {
-      icon: BarChart2,
+      icon: MdOutlineQueryStats,
       title: "Interactive Dashboards",
       description:
         "Create customizable dashboards with drag-and-drop widgets to visualize your data exactly how you need it.",

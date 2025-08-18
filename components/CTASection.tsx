@@ -2,6 +2,9 @@ import React from 'react';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 
+import Link from 'next/link';
+
+
 const CTASection = () => {
   return (
     <section className="py-16 md:py-24 px-6 md:mt-20 bg-gradient-to-r from-primary to-secondary text-white">
@@ -13,11 +16,14 @@ const CTASection = () => {
           Join thousands of users who save hours every month with our bank statement converter.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-gray-100">
+        <Link href="/login">
+          <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-gray-100 cursor-pointer" >
+          
             <span>Start Converting Now</span>
             <ArrowRight className="h-4 w-4 ml-2" />
-          </Button>
-          <Button size="lg" variant="outline" className="border-white  hover:bg-transparent text-black">
+            </Button>
+          </Link>
+          <Button size="lg" variant="outline" className="border-white  hover:bg-transparent hover:text-white text-black">
             <span>Contact Sales</span>
           </Button>
         </div>

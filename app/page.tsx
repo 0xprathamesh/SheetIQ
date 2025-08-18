@@ -8,7 +8,7 @@ import ProcessSteps from "@/components/ProcessSteps";
 import Pricing from "@/components/Pricing";
 import FAQ from "@/components/FAQ";
 import CTASection from "@/components/CTASection";
-// import Footer from "@/components/Footer";
+import Footer from "@/components/Footer";
 import DevelopmentAlert from "@/components/DevelopmentAlert";
 
 const page = () => {
@@ -31,7 +31,7 @@ const page = () => {
       </main> */}
       <FAQ />
       <CTASection />
-      {/* <Footer /> */}
+          <Footer />
     </div>
   );
 };

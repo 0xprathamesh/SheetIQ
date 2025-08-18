@@ -1,6 +1,7 @@
 import React from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, FileText, Lock } from "lucide-react";
+import Link from "next/link";
 
 
 const Hero = () => {
@@ -23,10 +24,13 @@ const Hero = () => {
                 <span>Start Converting</span>
                 <ArrowRight className="h-4 w-4 ml-1" />
               </Button>
+              <Link href="#pricing">
               <Button variant="outline" size="lg" className="gap-2">
                 <Lock className="h-5 w-5" />
-                <span>Try Without Signup</span>
+
+                <span >View Pricing</span>
               </Button>
+              </Link>
             </div>
             <div className="flex items-center pt-2 text-sm text-gray-500">
               <Lock className="h-4 w-4 mr-2 text-secondary" />
