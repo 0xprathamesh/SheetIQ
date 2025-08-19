@@ -25,13 +25,15 @@ const Hero = () => {
                 <span>Start Converting</span>
                 <ArrowRight className="h-4 w-4 ml-1" />
               </Button>
-              <Link href="#pricing">
-              <Button variant="outline" size="lg" className="gap-2">
+            
+              <Button variant="outline" size="lg" className="gap-2 flex itmes-center">
+              <Link href="#pricing" className="flex gap-2 ">
                 <Lock className="h-5 w-5" />
 
                 <span >View Pricing</span>
-              </Button>
               </Link>
+              </Button>
+              
             </div>
             <div className="flex items-center pt-2 text-sm text-gray-500">
               <Lock className="h-4 w-4 mr-2 text-secondary" />

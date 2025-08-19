@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Phone } from 'lucide-react';
 
 import Link from 'next/link';
 
@@ -23,9 +23,14 @@ const CTASection = () => {
             <ArrowRight className="h-4 w-4 ml-2" />
             </Button>
           </Link>
+          <Link href="/contact">  
           <Button size="lg" variant="outline" className="border-white  hover:bg-transparent hover:text-white text-black">
-            <span>Contact Sales</span>
+              <span>Contact Sales</span>
+              <Phone
+              className="h-4 w-4 ml-2"
+              />
           </Button>
+          </Link>
         </div>
       </div>
     </section>
