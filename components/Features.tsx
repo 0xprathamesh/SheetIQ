@@ -8,7 +8,7 @@ import {
   TrendingUp,
   LucideIcon,
 } from "lucide-react";
-import { MdOutlineQueryStats  } from "react-icons/md";
+import { MdOutlineQueryStats } from "react-icons/md";
 import { IconType } from "react-icons";
 interface FeatureCardProps {
   icon: IconType | LucideIcon;
@@ -31,40 +31,40 @@ const FeatureCard = ({ icon: Icon, title, description }: FeatureCardProps) => {
 const FeaturesSection = () => {
   const features = [
     {
-      icon: MdOutlineQueryStats,
-      title: "Interactive Dashboards",
+      icon: Lock,
+      title: "Security & Privacy",
       description:
-        "Create customizable dashboards with drag-and-drop widgets to visualize your data exactly how you need it.",
+        "TLS 1.2+ in transit and industry‑standard encryption at rest. We never sell your data and follow privacy‑first practices.",
+    },
+    {
+      icon: MdOutlineQueryStats,
+      title: "High Accuracy",
+      description:
+        "Purpose‑built parsing for bank statements with row‑level normalization and totals reconciliation for trustworthy outputs.",
     },
     {
       icon: Zap,
-      title: "Real-time Analytics",
+      title: "Fast Conversions",
       description:
-        "Monitor performance metrics in real-time with automatic updates and instant notifications on important changes.",
-    },
-    {
-      icon: PieChart,
-      title: "Advanced Reporting",
-      description:
-        "Generate comprehensive reports with just a few clicks and schedule automated delivery to stakeholders.",
+        "Convert typical statements to clean Excel in seconds. Built for throughput so your team isn’t waiting on files.",
     },
     {
       icon: Users,
-      title: "User Behavior Tracking",
+      title: "Wide Support",
       description:
-        "Understand exactly how users interact with your platform through detailed behavior analysis and heatmaps.",
+        "Works with statements from major banks and exports tidy XLSX/CSV that fit right into your spreadsheets and workflows.",
     },
     {
-      icon: Lock,
-      title: "Data Security",
+      icon: PieChart,
+      title: "Spend Analyzer (Soon)",
       description:
-        "Enterprise-grade security with end-to-end encryption and compliance with major data protection regulations.",
+        "Auto‑categorize spend with reports and suggestions to help you spot trends and outliers. Coming soon.",
     },
     {
       icon: TrendingUp,
-      title: "Predictive Insights",
+      title: "Clear Usage",
       description:
-        "Leverage AI-powered predictions to anticipate trends and make data-driven decisions for your business.",
+        "Fair daily/monthly page limits per plan with real‑time tracking, so you always know what’s remaining.",
     },
   ];
 
@@ -73,11 +73,11 @@ const FeaturesSection = () => {
       <div className="container max-w-7xl ">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Powerful Analytics Features
+            Built for accuracy, speed, and privacy
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Everything you need to understand your data and grow your business
-            with actionable insights.
+            Real features teams rely on to convert bank statements into
+            analysis‑ready spreadsheets with confidence.
           </p>
         </div>
 

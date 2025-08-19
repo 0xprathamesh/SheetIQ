@@ -7,6 +7,7 @@ import {
   Settings,
   CreditCard,
   History,
+  Lock,
 } from "lucide-react";
 import { Button } from "./ui/button";
 import Link from "next/link";
@@ -125,6 +126,14 @@ const Header = () => {
                       </Link>
                     </DropdownMenuItem>
                     <DropdownMenuSeparator />
+
+            
+                    <DropdownMenuItem asChild>
+                      <Link href="/forgot-password" className="cursor-pointer">
+                        <Lock className="mr-2 h-4 w-4" />
+                        <span>Forgot Password</span>
+                      </Link>
+                    </DropdownMenuItem>
                     <DropdownMenuItem
                       className="cursor-pointer text-destructive focus:text-destructive"
                       onClick={() => signOut({ callbackUrl: "/" })}

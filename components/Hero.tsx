@@ -2,6 +2,7 @@ import React from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, FileText, Lock } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 
 const Hero = () => {
@@ -42,10 +43,12 @@ const Hero = () => {
           <div className="w-full md:w-1/2">
             <div className="relative">
               <div className="bg-gradient-to-tr from-primary/20 to-secondary/20 rounded-2xl p-8 shadow-lg animate-float">
-                <img
+                <Image
                   src="/hero_img.png"
                   alt="Bank statement to Excel conversion"
                   className="w-full h-auto rounded-lg shadow-md "
+                  width={500}
+                  height={500}
                 />
                 <div className="absolute -bottom-4 -right-4 bg-secondary text-white px-4 py-2 rounded-lg text-sm font-medium shadow-lg">
                   100% Accurate Conversion

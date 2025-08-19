@@ -27,6 +27,8 @@ model User {
   image          String?
   passwordHash   String?
   planId         String?
+  resetToken     String?
+  resetTokenExpiry DateTime?
   plan           Plan?     @relation(fields: [planId], references: [id])
   createdAt      DateTime  @default(now())
   updatedAt      DateTime  @updatedAt
