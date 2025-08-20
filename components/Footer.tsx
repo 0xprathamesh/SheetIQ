@@ -1,17 +1,16 @@
 import React from "react";
-import { BarChart2 } from "lucide-react";
 import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
-
+import { MdOutlineQueryStats } from "react-icons/md";
 const Footer = () => {
   return (
     <footer className="bg-gray-900 text-gray-400 py-12 w-full">
       <div className="container max-w-[1400px] mx-auto  px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Company Info */}
+         
           <div className="col-span-1">
             <div className="flex items-center gap-2 mb-4">
-              <BarChart2 className="h-6 w-6 text-primary" />
-              <span className="font-bold text-xl text-white">Statify</span>
+              <MdOutlineQueryStats className="h-6 w-6 text-primary" />
+              <span className="font-bold text-xl text-white">SheetIQ</span>
             </div>
             <p className="mb-4">
               The world&apos;s most trusted bank statement converter. Transform
@@ -45,7 +44,7 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
+        
           <div>
             <h3 className="text-white font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
@@ -83,7 +82,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Resources */}
+
           <div>
             <h3 className="text-white font-semibold mb-4">Resources</h3>
             <ul className="space-y-2">
@@ -115,7 +114,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Legal */}
+       
           <div>
             <h3 className="text-white font-semibold mb-4">Legal</h3>
             <ul className="space-y-2">
@@ -144,7 +143,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-gray-800 mt-10 pt-6 flex flex-col md:flex-row justify-between">
-          <p>© 2025 Statify. All rights reserved.</p>
+          <p>© 2025 SheetIQ. All rights reserved.</p>
           <p>Made with ♥ for the financial world</p>
         </div>
       </div>

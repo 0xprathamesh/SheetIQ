@@ -80,3 +80,6 @@ export default function NotFound() {
     </div>
   );
 }
+
+// check the remote of the code from github - git command - 
+// what is prassphrase - give ans =

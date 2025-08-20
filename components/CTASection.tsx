@@ -1,6 +1,9 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Phone } from 'lucide-react';
+
+import Link from 'next/link';
+
 
 const CTASection = () => {
   return (
@@ -13,13 +16,21 @@ const CTASection = () => {
           Join thousands of users who save hours every month with our bank statement converter.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-gray-100">
+        <Link href="/login">
+          <Button size="lg" variant="secondary" className="bg-white text-primary hover:bg-gray-100 cursor-pointer" >
+          
             <span>Start Converting Now</span>
             <ArrowRight className="h-4 w-4 ml-2" />
+            </Button>
+          </Link>
+          <Link href="/contact">  
+          <Button size="lg" variant="outline" className="border-white  hover:bg-transparent hover:text-white text-black">
+              <span>Contact Sales</span>
+              <Phone
+              className="h-4 w-4 ml-2"
+              />
           </Button>
-          <Button size="lg" variant="outline" className="border-white  hover:bg-transparent text-black">
-            <span>Contact Sales</span>
-          </Button>
+          </Link>
         </div>
       </div>
     </section>
