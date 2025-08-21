@@ -17,6 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "SheetIQ",
   description: "Bank Statement to Excel Converter",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
